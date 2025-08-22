@@ -1,0 +1,95 @@
+{
+  "customers": {
+    "atlantagutter": {
+      "businessName": "Atlanta Gutter Guard Pros",
+      "phone": "(470) 851-6780",
+      "webhookUrl": "https://czarkamxxx.app.n8n.cloud/webhook/ca436bba-e4cf-43d0-afa4-d80541d06722/chat",
+      "primaryColor": "#2e7d32",
+      "accentColor": "#4caf50",
+      "icon": "🏠",
+      "industry": "gutter",
+      "greeting": "Hi! I'm here to help you with gutter guards, instant quotes, and scheduling. What's your name?",
+      "services": ["gutter guards", "installation", "quotes", "repairs", "cleaning"],
+      "serviceArea": "Atlanta Metro Area",
+      "hours": "Monday-Friday 8AM-6PM",
+      "website": "atlantagutterguardpros.com"
+    },
+    "demo": {
+      "businessName": "Demo Business",
+      "phone": "(555) 123-4567",
+      "webhookUrl": "https://webhook.site/demo",
+      "primaryColor": "#1976d2",
+      "accentColor": "#42a5f5",
+      "icon": "💬",
+      "industry": "general",
+      "greeting": "Hello! How can I help you today?",
+      "services": ["support", "information", "assistance"]
+    },
+    "contractor": {
+      "businessName": "Home Improvement Pros",
+      "phone": "(555) 987-6543",
+      "webhookUrl": "https://n8n.example.com/webhook/contractor/chat",
+      "primaryColor": "#ff5722",
+      "accentColor": "#ff8a65",
+      "icon": "🔨",
+      "industry": "contractor",
+      "greeting": "Hello! I can help you with quotes, scheduling, and project information. What's your name?",
+      "services": ["estimates", "scheduling", "project planning", "materials"]
+    }
+  },
+  "defaultSettings": {
+    "position": "bottom-right",
+    "primaryColor": "#2196f3",
+    "accentColor": "#64b5f6",
+    "icon": "💬",
+    "industry": "general",
+    "greeting": "Hi! How can I help you today?"
+  },
+  "industryTemplates": {
+    "gutter": {
+      "businessName": "Gutter Guard Pros",
+      "icon": "🏠",
+      "primaryColor": "#2e7d32",
+      "accentColor": "#4caf50",
+      "greeting": "Hi! I'm here to help you with gutter guards, instant quotes, and scheduling. What's your name?",
+      "services": ["gutter guards", "installation", "quotes", "repairs", "cleaning"],
+      "backupResponses": {
+        "quote": "I'd love to give you a quote! Our gutter guard installation typically ranges from $8-15 per linear foot. Call {phone} for an exact quote!",
+        "appointment": "Perfect! We offer free inspections Monday-Friday 8AM-6PM. Call {phone} to schedule your appointment!",
+        "clogged": "Tired of clogged gutters? Our micro-mesh gutter guards solve that forever! Call {phone} for a free consultation!"
+      }
+    },
+    "contractor": {
+      "businessName": "Home Improvement Pros",
+      "icon": "🔨",
+      "primaryColor": "#ff5722",
+      "accentColor": "#ff8a65",
+      "greeting": "Hello! I can help you with quotes, scheduling, and project information. What's your name?",
+      "services": ["estimates", "scheduling", "project planning", "materials"]
+    },
+    "landscaping": {
+      "businessName": "Landscaping Pros",
+      "icon": "🌿",
+      "primaryColor": "#4caf50",
+      "accentColor": "#81c784",
+      "greeting": "Hi! I can help you with landscaping quotes, design ideas, and scheduling. What's your name?",
+      "services": ["landscaping", "design", "maintenance", "installation"]
+    },
+    "hvac": {
+      "businessName": "HVAC Pros",
+      "icon": "❄️",
+      "primaryColor": "#2196f3",
+      "accentColor": "#64b5f6",
+      "greeting": "Hello! I can help you with HVAC service, repairs, and installations. What's your name?",
+      "services": ["HVAC repair", "installation", "maintenance", "emergency service"]
+    },
+    "roofing": {
+      "businessName": "Roofing Pros",
+      "icon": "🏠",
+      "primaryColor": "#795548",
+      "accentColor": "#a1887f",
+      "greeting": "Hi! I can help you with roofing quotes, repairs, and installations. What's your name?",
+      "services": ["roofing", "repairs", "installation", "inspection"]
+    }
+  }
+}

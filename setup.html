@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Widget Setup - GetYourTemplate.com</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .container {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+            max-width: 600px;
+            width: 100%;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .header h1 {
+            color: #333;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        .header p {
+            color: #666;
+            font-size: 1.1rem;
+        }
+        .form-group {
+            margin-bottom: 25px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #333;
+        }
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 12px 16px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+        }
+        .form-group input:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+        .color-input {
+            height: 50px;
+            padding: 0;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        .preview-section {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 25px;
+            margin: 30px 0;
+            border: 2px solid #e9ecef;
+        }
+        .preview-section h3 {
+            color: #333;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        .code-output {
+            background: #1a1a1a;
+            color: #00ff00;
+            padding: 20px;
+            border-radius: 10px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9rem;
+            word-break: break-all;
+            line-height: 1.6;
+            overflow-x: auto;
+        }
+        .copy-button {
+            background: #28a745;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            margin-top: 10px;
+            transition: background 0.3s ease;
+        }
+        .copy-button:hover {
+            background: #218838;
+        }
+        .generate-button {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 12px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            width: 100%;
+            transition: transform 0.3s ease;
+        }
+        .generate-button:hover {
+            transform: translateY(-2px);
+        }
+        .industry-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 10px;
+            margin-top: 10px;
+        }
+        .industry-option {
+            padding: 10px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 0.9rem;
+        }
+        .industry-option:hover {
+            border-color: #667eea;
+            background: #f0f4ff;
+        }
+        .industry-option.selected {
+            border-color: #667eea;
+            background: #667eea;
+            color: white;
+        }
+        .help-text {
+            font-size: 0.8rem;
+            color: #666;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚀 Widget Generator</h1>
+            <p>Create your custom chat widget in 60 seconds</p>
+        </div>
+
+        <form id="widgetForm">
+            <div class="form-group">
+                <label for="businessName">Business Name</label>
+                <input type="text" id="businessName" placeholder="Atlanta Gutter Guard Pros" required>
+                <div class="help-text">This appears in your chat widget header</div>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="(470) 851-6780" required>
+                <div class="help-text">Used in backup responses when AI is offline</div>
+            </div>
+
+            <div class="form-group">
+                <label>Industry Type</label>
+                <div class="industry-grid">
+                    <div class="industry-option" data-industry="gutter">
+                        🏠 Gutter
+                    </div>
+                    <div class="industry-option" data-industry="hvac">
+                        ❄️ HVAC
+                    </div>
+                    <div class="industry-option" data-industry="roofing">
+                        🏠 Roofing
+                    </div>
+                    <div class="industry-option" data-industry="contractor">
+                        🔨 Contractor
+                    </div>
+                    <div class="industry-option" data-industry="landscaping">
+                        🌿 Landscaping
+                    </div>
+                    <div class="industry-option" data-industry="general">
+                        💬 General
+                    </div>
+                </div>
+                <input type="hidden" id="industry" value="general">
+            </div>
+
+            <div class="form-group">
+                <label for="primaryColor">Primary Color</label>
+                <input type="color" id="primaryColor" value="#2e7d32" class="color-input">
+            </div>
+
+            <div class="form-group">
+                <label for="accentColor">Accent Color</label>
+                <input type="color" id="accentColor" value="#4caf50" class="color-input">
+            </div>
+
+            <div class="form-group">
+                <label for="position">Widget Position</label>
+                <select id="position">
+                    <option value="bottom-right">Bottom Right</option>
+                    <option value="bottom-left">Bottom Left</option>
+                    <option value="top-right">Top Right</option>
+                    <option value="top-left">Top Left</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="webhookUrl">n8n Webhook URL (Optional)</label>
+                <input type="url" id="webhookUrl" placeholder="https://your-n8n.com/webhook/...">
+                <div class="help-text">Leave blank to use backup responses only</div>
+            </div>
+
+            <button type="submit" class="generate-button">
+                🎯 Generate My Widget Code
+            </button>
+        </form>
+
+        <div class="preview-section" id="previewSection" style="display: none;">
+            <h3>📋 Your Widget Embed Code</h3>
+            <div class="code-output" id="codeOutput"></div>
+            <button type="button" class="copy-button" onclick="copyCode()">
+                📋 Copy Code
+            </button>
+            <div class="help-text" style="margin-top: 15px;">
+                Paste this code before the closing &lt;/body&gt; tag on your website
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let selectedIndustry = 'general';
+
+        // Industry selection
+        document.querySelectorAll('.industry-option').forEach(option => {
+            option.addEventListener('click', function() {
+                document.querySelectorAll('.industry-option').forEach(opt => opt.classList.remove('selected'));
+                this.classList.add('selected');
+                selectedIndustry = this.dataset.industry;
+                document.getElementById('industry').value = selectedIndustry;
+                
+                // Update colors based on industry
+                const industryColors = {
+                    'gutter': { primary: '#2e7d32', accent: '#4caf50' },
+                    'hvac': { primary: '#2196f3', accent: '#64b5f6' },
+                    'roofing': { primary: '#795548', accent: '#a1887f' },
+                    'contractor': { primary: '#ff5722', accent: '#ff8a65' },
+                    'landscaping': { primary: '#4caf50', accent: '#81c784' },
+                    'general': { primary: '#2196f3', accent: '#64b5f6' }
+                };
+                
+                if (industryColors[selectedIndustry]) {
+                    document.getElementById('primaryColor').value = industryColors[selectedIndustry].primary;
+                    document.getElementById('accentColor').value = industryColors[selectedIndustry].accent;
+                }
+            });
+        });
+
+        // Set default selection
+        document.querySelector('.industry-option[data-industry="general"]').classList.add('selected');
+
+        // Form submission
+        document.getElementById('widgetForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const businessName = encodeURIComponent(document.getElementById('businessName').value);
+            const phone = encodeURIComponent(document.getElementById('phone').value);
+            const industry = document.getElementById('industry').value;
+            const primaryColor = encodeURIComponent(document.getElementById('primaryColor').value);
+            const accentColor = encodeURIComponent(document.getElementById('accentColor').value);
+            const position = document.getElementById('position').value;
+            const webhookUrl = document.getElementById('webhookUrl').value;
+            
+            // Build URL parameters
+            let params = `?business=${businessName}&phone=${phone}&industry=${industry}&color=${primaryColor}&accent=${accentColor}&position=${position}`;
+            
+            if (webhookUrl) {
+                params += `&webhook=${encodeURIComponent(webhookUrl)}`;
+            }
+            
+            // Generate embed code
+            const embedCode = `<script src="https://getyourtemplate.com/widgets/chat.js${params}"></script>`;
+            
+            // Show preview
+            document.getElementById('codeOutput').textContent = embedCode;
+            document.getElementById('previewSection').style.display = 'block';
+            document.getElementById('previewSection').scrollIntoView({ behavior: 'smooth' });
+        });
+
+        // Copy to clipboard
+        function copyCode() {
+            const code = document.getElementById('codeOutput').textContent;
+            navigator.clipboard.writeText(code).then(function() {
+                const button = document.querySelector('.copy-button');
+                const originalText = button.textContent;
+                button.textContent = '✅ Copied!';
+                button.style.background = '#28a745';
+                
+                setTimeout(() => {
+                    button.textContent = originalText;
+                    button.style.background = '#28a745';
+                }, 2000);
+            });
+        }
+    </script>
+</body>
+</html>

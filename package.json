@@ -1,0 +1,37 @@
+{
+  "name": "getyourtemplate-widgets",
+  "version": "1.0.0",
+  "description": "Universal chat widget hosting service for businesses",
+  "main": "widgets/chat.js",
+  "scripts": {
+    "start": "python -m http.server 8080",
+    "dev": "python -m http.server 8080",
+    "build": "echo 'No build required - static files'",
+    "deploy": "echo 'Deploy to CloudFlare Pages via GitHub integration'"
+  },
+  "keywords": [
+    "chat",
+    "widget",
+    "n8n",
+    "ai",
+    "customer-service",
+    "lead-generation",
+    "business-automation"
+  ],
+  "author": "GetYourTemplate.com",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/getyourtemplate-widgets.git"
+  },
+  "homepage": "https://getyourtemplate.com",
+  "files": [
+    "widgets/",
+    "demo.html",
+    "setup.html",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

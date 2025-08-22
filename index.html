@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GetYourTemplate.com - Universal Chat Widgets</title>
+    <meta name="description" content="Professional AI chat widgets for any business. One-line deployment, works everywhere.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: white;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        .hero {
+            text-align: center;
+            padding: 100px 0;
+        }
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .cta-button {
+            background: rgba(255,255,255,0.2);
+            backdrop-filter: blur(10px);
+            color: white;
+            text-decoration: none;
+            padding: 15px 30px;
+            border-radius: 15px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255,255,255,0.3);
+        }
+        .cta-button:hover {
+            background: rgba(255,255,255,0.3);
+            transform: translateY(-3px);
+        }
+        .cta-button.primary {
+            background: linear-gradient(135deg, #4CAF50, #45a049);
+            border: none;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 80px 0;
+        }
+        .feature {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+        .feature h3 {
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+        .code-example {
+            background: rgba(0,0,0,0.3);
+            border-radius: 15px;
+            padding: 30px;
+            margin: 50px 0;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+        .code-example h3 {
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .code-block {
+            background: #1a1a1a;
+            color: #00ff00;
+            padding: 20px;
+            border-radius: 10px;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+        .footer {
+            text-align: center;
+            padding: 50px 0;
+            border-top: 1px solid rgba(255,255,255,0.2);
+            margin-top: 80px;
+        }
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="hero">
+            <h1>🚀 Universal Chat Widgets</h1>
+            <p>Professional AI chat widgets for any business.<br>One-line deployment, works everywhere.</p>
+            
+            <div class="cta-buttons">
+                <a href="/setup.html" class="cta-button primary">🎯 Create Your Widget</a>
+                <a href="/demo.html" class="cta-button">👀 View Demo</a>
+                <a href="/README.md" class="cta-button">📚 Documentation</a>
+            </div>
+        </div>
+
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">⚡</div>
+                <h3>Lightning Fast</h3>
+                <p>Loads in under 1 second on any website. Optimized for performance and reliability.</p>
+            </div>
+            
+            <div class="feature">
+                <div class="feature-icon">🎨</div>
+                <h3>Fully Customizable</h3>
+                <p>Brand colors, business name, phone number, position, and industry-specific templates.</p>
+            </div>
+            
+            <div class="feature">
+                <div class="feature-icon">🤖</div>
+                <h3>AI Powered</h3>
+                <p>Connects to n8n workflows, OpenAI, and any AI system. Intelligent backup responses included.</p>
+            </div>
+            
+            <div class="feature">
+                <div class="feature-icon">📱</div>
+                <h3>Mobile Ready</h3>
+                <p>Perfect on desktop, tablet, and mobile. Responsive design that works everywhere.</p>
+            </div>
+            
+            <div class="feature">
+                <div class="feature-icon">🔒</div>
+                <h3>Secure & Private</h3>
+                <p>HTTPS encryption, CORS protection, and enterprise-grade security built-in.</p>
+            </div>
+            
+            <div class="feature">
+                <div class="feature-icon">🌍</div>
+                <h3>Global CDN</h3>
+                <p>Fast loading worldwide via CloudFlare. 99.9% uptime guaranteed.</p>
+            </div>
+        </div>
+
+        <div class="code-example">
+            <h3>💻 How Easy Is It?</h3>
+            <div class="code-block">
+&lt;!-- Just add this ONE line to your website --&gt;
+&lt;script src="https://getyourtemplate.com/widgets/chat.js?business=Your+Business&phone=(555)123-4567"&gt;&lt;/script&gt;
+
+&lt;!-- That's it! Your chat widget is live. --&gt;
+            </div>
+        </div>
+
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">🏠</div>
+                <h3>Gutter Guard Companies</h3>
+                <p>Pre-configured for gutter guard businesses with quote generation and appointment scheduling.</p>
+            </div>
+            
+            <div class="feature">
+                <div class="feature-icon">🔨</div>
+                <h3>General Contractors</h3>
+                <p>Perfect for home improvement contractors with estimate requests and project planning.</p>
+            </div>
+            
+            <div class="feature">
+                <div class="feature-icon">❄️</div>
+                <h3>HVAC Companies</h3>
+                <p>Specialized for heating and cooling companies with emergency service and maintenance.</p>
+            </div>
+            
+            <div class="feature">
+                <div class="feature-icon">🌿</div>
+                <h3>Landscaping Pros</h3>
+                <p>Tailored for landscaping businesses with design consultations and maintenance scheduling.</p>
+            </div>
+            
+            <div class="feature">
+                <div class="feature-icon">🏠</div>
+                <h3>Roofing Companies</h3>
+                <p>Built for roofing contractors with inspection booking and repair estimates.</p>
+            </div>
+            
+            <div class="feature">
+                <div class="feature-icon">💼</div>
+                <h3>Any Business</h3>
+                <p>Fully customizable for any industry with your specific branding and messaging.</p>
+            </div>
+        </div>
+
+        <div class="code-example">
+            <h3>🎯 Industry Examples</h3>
+            <div class="code-block">
+&lt;!-- Gutter Guard Company --&gt;
+&lt;script src="https://getyourtemplate.com/widgets/chat.js?id=atlantagutter"&gt;&lt;/script&gt;
+
+&lt;!-- HVAC Company --&gt;
+&lt;script src="https://getyourtemplate.com/widgets/chat.js?industry=hvac&business=AC+Pros&phone=(555)COLD-AIR"&gt;&lt;/script&gt;
+
+&lt;!-- Custom Business --&gt;
+&lt;script src="https://getyourtemplate.com/widgets/chat.js?business=Your+Business&phone=(555)123-4567&color=%23ff5722"&gt;&lt;/script&gt;
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2024 GetYourTemplate.com - Universal Chat Widget Platform</p>
+            <p style="margin-top: 10px; opacity: 0.8;">Solving customer deployment headaches, one widget at a time.</p>
+        </div>
+    </div>
+
+    <!-- Demo the widget on our own site -->
+    <script src="./widgets/chat.js?business=GetYourTemplate&phone=(555)WIDGETS&industry=general&color=%23667eea&accent=%23764ba2&greeting=Hi!+Want+to+add+a+chat+widget+to+your+site%3F"></script>
+</body>
+</html>
